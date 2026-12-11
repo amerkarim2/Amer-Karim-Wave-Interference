@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-wave-interference",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Wave interference: double slit fringe spacing, the wavelength from a measured pattern and the diffraction grating, by Amer Karim",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
